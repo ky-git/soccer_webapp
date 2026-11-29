@@ -1,15 +1,7 @@
 {
-  "last_full_update": "2026-11-28T20:51:34.371711+09:00",
+  "last_full_update": "2026-11-29T19:28:08.241114+09:00",
   "fixtures_snapshot": {
     "NWSL": [
-      {
-        "event_id": "401933734",
-        "日時(JST)": "2026-11-15 02:00 JST",
-        "ホーム": "Washington Spirit",
-        "アウェイ": "Utah Royals",
-        "スコア": "2 - 1",
-        "状況": "Full Time"
-      },
       {
         "event_id": "401933740",
         "日時(JST)": "2026-11-16 05:00 JST",
@@ -28,38 +20,6 @@
       }
     ],
     "WSL": [
-      {
-        "event_id": "401902863",
-        "日時(JST)": "2026-11-14 21:45 JST",
-        "ホーム": "Manchester United",
-        "アウェイ": "Crystal Palace",
-        "スコア": "2 - 0",
-        "状況": "Full Time"
-      },
-      {
-        "event_id": "401902865",
-        "日時(JST)": "2026-11-14 22:30 JST",
-        "ホーム": "Chelsea",
-        "アウェイ": "Manchester City",
-        "スコア": "1 - 0",
-        "状況": "Full Time"
-      },
-      {
-        "event_id": "401902861",
-        "日時(JST)": "2026-11-15 00:00 JST",
-        "ホーム": "Tottenham Hotspur",
-        "アウェイ": "Everton",
-        "スコア": "0 - 0",
-        "状況": "Full Time"
-      },
-      {
-        "event_id": "401902862",
-        "日時(JST)": "2026-11-15 02:15 JST",
-        "ホーム": "Brighton & Hove Albion",
-        "アウェイ": "Liverpool",
-        "スコア": "0 - 3",
-        "状況": "Full Time"
-      },
       {
         "event_id": "401902859",
         "日時(JST)": "2026-11-15 23:00 JST",
@@ -117,19 +77,19 @@
         "状況": "Full Time"
       },
       {
-        "event_id": "401902855",
-        "日時(JST)": "2026-11-22 23:00 JST",
-        "ホーム": "Everton",
-        "アウェイ": "Brighton & Hove Albion",
-        "スコア": "0 - 1",
-        "状況": "Full Time"
-      },
-      {
         "event_id": "401902856",
         "日時(JST)": "2026-11-22 23:00 JST",
         "ホーム": "Charlton Athletic",
         "アウェイ": "Aston Villa",
         "スコア": "1 - 1",
+        "状況": "Full Time"
+      },
+      {
+        "event_id": "401902855",
+        "日時(JST)": "2026-11-22 23:00 JST",
+        "ホーム": "Everton",
+        "アウェイ": "Brighton & Hove Albion",
+        "スコア": "0 - 1",
         "状況": "Full Time"
       },
       {
@@ -141,18 +101,18 @@
         "状況": "Full Time"
       },
       {
-        "event_id": "401902851",
-        "日時(JST)": "2026-12-12 04:00 JST",
-        "ホーム": "Everton",
-        "アウェイ": "Arsenal",
-        "スコア": "未消化",
-        "状況": "Scheduled"
-      },
-      {
         "event_id": "401902846",
         "日時(JST)": "2026-12-12 04:00 JST",
         "ホーム": "Tottenham Hotspur",
         "アウェイ": "Charlton Athletic",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902851",
+        "日時(JST)": "2026-12-12 04:00 JST",
+        "ホーム": "Everton",
+        "アウェイ": "Arsenal",
         "スコア": "未消化",
         "状況": "Scheduled"
       },
@@ -209,6 +169,46 @@
         "日時(JST)": "2026-12-19 21:45 JST",
         "ホーム": "Brighton & Hove Albion",
         "アウェイ": "Chelsea",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902843",
+        "日時(JST)": "2026-12-20 21:00 JST",
+        "ホーム": "Charlton Athletic",
+        "アウェイ": "Arsenal",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902839",
+        "日時(JST)": "2026-12-20 21:00 JST",
+        "ホーム": "Manchester City",
+        "アウェイ": "Everton",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902838",
+        "日時(JST)": "2026-12-20 23:00 JST",
+        "ホーム": "West Ham United",
+        "アウェイ": "Birmingham City",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902840",
+        "日時(JST)": "2026-12-20 23:00 JST",
+        "ホーム": "Liverpool",
+        "アウェイ": "Crystal Palace",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902842",
+        "日時(JST)": "2026-12-20 23:30 JST",
+        "ホーム": "Manchester United",
+        "アウェイ": "Tottenham Hotspur",
         "スコア": "未消化",
         "状況": "Scheduled"
       }
