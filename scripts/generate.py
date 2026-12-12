@@ -708,7 +708,7 @@ def main():
             "goals": get_leaders(league, "goalsLeaders").head(10),
             "assists": get_leaders(league, "assistsLeaders").head(10),
         }
-        fixtures_data[league] = get_fixtures(league, days_back=45)
+        fixtures_data[league] = get_fixtures(league, days_back=30)
         team_colors.update(get_team_colors(league))
 
     # 終了済み試合の詳細(スタメン・得点者/時刻・スタッツ)をまとめて取得
