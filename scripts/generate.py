@@ -28,6 +28,8 @@ JST = ZoneInfo("Asia/Tokyo")
 LEAGUES = {"NWSL": "usa.nwsl", "WSL": "eng.w.1"}
 TIMEOUT = 15
 
+FIXTURE_COLUMNS = ["event_id", "日時(JST)", "ホーム", "アウェイ", "スコア", "状況"]
+
 LEAGUE_STYLE = {
     "NWSL": {"band_bg": "#eaf2fb", "label_bg": "#2f6fb3"},
     "WSL":  {"band_bg": "#fbeaea", "label_bg": "#b3392f"},
@@ -156,7 +158,9 @@ def get_fixtures(league_name: str, days_back: int = 14, days_forward: int = 21) 
                 "状況": status.get("description"),
             })
 
-    df = pd.DataFrame(rows)
+    # 0件(オフシーズン等)でも列だけは持つDataFrameにする。
+    # これがないと下流の df["状況"] などでKeyErrorになる。
+    df = pd.DataFrame(rows, columns=FIXTURE_COLUMNS)
     if not df.empty:
         df = df.sort_values("日時(JST)").reset_index(drop=True)
     return df
@@ -323,6 +327,12 @@ def get_match_details(league_name: str, event_id: str, home_name: str, away_name
 def get_all_match_details(league_name: str, fixtures_df: pd.DataFrame) -> dict:
     """終了済みの試合すべてについて詳細を取得し、event_idをキーにした辞書で返す"""
     details = {}
+
+    # 試合データがない(オフシーズン等)場合はスキップ
+    if fixtures_df is None or fixtures_df.empty or "状況" not in fixtures_df.columns:
+        print(f"  {league_name}: 試合データがないためスキップします")
+        return details
+
     completed = fixtures_df[fixtures_df["状況"] == "Full Time"]
     for _, row in completed.iterrows():
         detail = get_match_details(league_name, row["event_id"], row["ホーム"], row["アウェイ"])
