@@ -1,5 +1,5 @@
 {
-  "last_full_update": "2026-12-12T12:24:43.637423+09:00",
+  "last_full_update": "2026-12-13T04:42:29.059683+09:00",
   "fixtures_snapshot": {
     "NWSL": [
       {
@@ -161,8 +161,8 @@
         "日時(JST)": "2026-12-12 21:45 JST",
         "ホーム": "Chelsea",
         "アウェイ": "London City Lionesses",
-        "スコア": "未消化",
-        "状況": "Scheduled"
+        "スコア": "5 - 1",
+        "状況": "Full Time"
       },
       {
         "event_id": "401902847",
