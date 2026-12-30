@@ -1,5 +1,5 @@
 {
-  "last_full_update": "2026-12-29T11:26:38.043976+09:00",
+  "last_full_update": "2026-12-30T09:41:43.183991+09:00",
   "fixtures_snapshot": {
     "NWSL": [],
     "WSL": [
@@ -76,19 +76,19 @@
         "状況": "Full Time"
       },
       {
-        "event_id": "401902839",
-        "日時(JST)": "2026-12-20 21:00 JST",
-        "ホーム": "Manchester City",
-        "アウェイ": "Everton",
-        "スコア": "5 - 1",
-        "状況": "Full Time"
-      },
-      {
         "event_id": "401902843",
         "日時(JST)": "2026-12-20 21:00 JST",
         "ホーム": "Charlton Athletic",
         "アウェイ": "Arsenal",
         "スコア": "0 - 3",
+        "状況": "Full Time"
+      },
+      {
+        "event_id": "401902839",
+        "日時(JST)": "2026-12-20 21:00 JST",
+        "ホーム": "Manchester City",
+        "アウェイ": "Everton",
+        "スコア": "5 - 1",
         "状況": "Full Time"
       },
       {
@@ -148,14 +148,6 @@
         "状況": "Scheduled"
       },
       {
-        "event_id": "401902835",
-        "日時(JST)": "2027-01-10 23:00 JST",
-        "ホーム": "Charlton Athletic",
-        "アウェイ": "Birmingham City",
-        "スコア": "未消化",
-        "状況": "Scheduled"
-      },
-      {
         "event_id": "401902837",
         "日時(JST)": "2027-01-10 23:00 JST",
         "ホーム": "Arsenal",
@@ -164,10 +156,74 @@
         "状況": "Scheduled"
       },
       {
+        "event_id": "401902835",
+        "日時(JST)": "2027-01-10 23:00 JST",
+        "ホーム": "Charlton Athletic",
+        "アウェイ": "Birmingham City",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
         "event_id": "401902832",
         "日時(JST)": "2027-01-11 00:00 JST",
         "ホーム": "Manchester City",
         "アウェイ": "Chelsea",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902826",
+        "日時(JST)": "2027-01-21 04:00 JST",
+        "ホーム": "Birmingham City",
+        "アウェイ": "Manchester City",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902825",
+        "日時(JST)": "2027-01-21 04:00 JST",
+        "ホーム": "Brighton & Hove Albion",
+        "アウェイ": "Tottenham Hotspur",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902830",
+        "日時(JST)": "2027-01-21 04:00 JST",
+        "ホーム": "Chelsea",
+        "アウェイ": "Charlton Athletic",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902828",
+        "日時(JST)": "2027-01-21 04:00 JST",
+        "ホーム": "Crystal Palace",
+        "アウェイ": "Aston Villa",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902829",
+        "日時(JST)": "2027-01-21 04:00 JST",
+        "ホーム": "Everton",
+        "アウェイ": "London City Lionesses",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902827",
+        "日時(JST)": "2027-01-21 04:00 JST",
+        "ホーム": "West Ham United",
+        "アウェイ": "Manchester United",
+        "スコア": "未消化",
+        "状況": "Scheduled"
+      },
+      {
+        "event_id": "401902824",
+        "日時(JST)": "2027-01-21 04:15 JST",
+        "ホーム": "Arsenal",
+        "アウェイ": "Liverpool",
         "スコア": "未消化",
         "状況": "Scheduled"
       }
